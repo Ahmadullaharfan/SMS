@@ -1,4 +1,3 @@
-import { Form } from './components/ui/form'
 import { Input } from './components/ui/input'
 import {Button} from './components/ui/button'
 import { ButtonGroup } from './components/ui/button-group'
@@ -21,8 +20,8 @@ import { Badge } from "./components/ui/badge";
 import { Checkbox } from "./components/ui/checkbox";
 
 import { ButtonGroupText } from "./components/ui/button-group";
-
 import './App.css'
+import { RecentDeals } from './pages/data-table';
 
 function App() {
 
@@ -133,7 +132,7 @@ function App() {
       <ButtonGroupText>2.4k followers</ButtonGroupText>
     </ButtonGroup>
     <ButtonGroup>
-      <Button size="sm" variant="default">
+      <Button size="sm" variant="outline">
         <UserPlusIcon />
         Following
       </Button>
@@ -141,11 +140,13 @@ function App() {
     </ButtonGroup>
   </div>
 
- Checkbox Example:
- <div className="flex items-center space-x-2">
+  Checkbox Example:
+  <div className="flex items-center space-x-2">
     <Checkbox id="checkbox-1" />
     <label htmlFor="checkbox-1">I agree to the terms and conditions</label>
-  </div>  
+  </div>
+
+  <RecentDeals />
 
     </>
   )
